@@ -276,7 +276,9 @@ export const siteContent = {
       ],
       resultPlaceholder:
         "[PLACEHOLDER: Add your verified outcome — e.g., audit turnaround time or reply rate measured across your own outreach runs.]",
-      statusNote: "Blueprint ready · Replace result & demo link with your verified metrics.",
+      statusNote: "Built & pushed to GitHub · Replace result & demo link with your live outreach metrics.",
+      repoUrl: "https://github.com/asifreduan69-tech/website-to-pitch-agent",
+      repoName: "asifreduan69-tech/website-to-pitch-agent",
     },
     {
       id: "property-inquiry-booking-agent",
@@ -324,7 +326,9 @@ export const siteContent = {
       ],
       resultPlaceholder:
         "[PLACEHOLDER: Add your verified outcome — e.g., response speed or qualified bookings measured after launch.]",
-      statusNote: "Blueprint ready · Replace result & demo link with your verified metrics.",
+      statusNote: "Built & pushed to GitHub · Replace result & demo link with your live deployment metrics.",
+      repoUrl: "https://github.com/asifreduan69-tech/real-estate-seo-support-agents",
+      repoName: "asifreduan69-tech/real-estate-seo-support-agents",
     },
     {
       id: "pr-regression-agent",
