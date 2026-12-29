@@ -231,12 +231,12 @@ export const siteContent = {
       repoName: "asifreduan69-tech/drive-invoice-worker",
     },
     {
-      id: "website-to-pitch-agent",
+      id: "website-audit-outreach-agent",
       number: "02",
       category: "Sales & Lead Ops",
-      title: "Website Audit & Outreach Agent",
-      tagline: "Business URL → structured site audit, grounded demo bot, and approval-gated outreach.",
-      stack: ["Python", "Playwright", "LLM API", "Google Sheets"],
+      title: "website-audit-outreach-agent — Website Audit & Outreach Agent",
+      tagline: "Business URL → Playwright crawl + mobile screenshots → evidence-backed audit, grounded demo bot, and approval dashboard.",
+      stack: ["Python", "Playwright", "SQLite", "FastAPI", "Gemini API"],
       problem:
         "Agencies and B2B teams spend hours manually reviewing prospect websites, spotting conversion gaps, and writing personalized outreach emails before every discovery call.",
       steps: [
@@ -275,10 +275,10 @@ export const siteContent = {
         },
       ],
       resultPlaceholder:
-        "[PLACEHOLDER: Add your verified outcome — e.g., audit turnaround time or reply rate measured across your own outreach runs.]",
-      statusNote: "Built & pushed to GitHub · Replace result & demo link with your live outreach metrics.",
-      repoUrl: "https://github.com/asifreduan69-tech/website-to-pitch-agent",
-      repoName: "asifreduan69-tech/website-to-pitch-agent",
+        "Verified end-to-end (6/6 automated tests + live run on automationintesting.online: 8 pages crawled, 20 knowledge items with source URLs, 8 mobile screenshots, grounded Demo Bot admitting unknowns, pending drafts in FastAPI dashboard). [PLACEHOLDER: Add client outreach reply rate once used on live campaigns.]",
+      statusNote: "Built & verified live · 6/6 automated tests + live SPA crawl passed.",
+      repoUrl: "https://github.com/asifreduan69-tech/website-audit-outreach-agent",
+      repoName: "asifreduan69-tech/website-audit-outreach-agent",
     },
     {
       id: "property-inquiry-booking-agent",
