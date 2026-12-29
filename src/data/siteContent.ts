@@ -45,6 +45,8 @@ export interface CaseStudy {
   demoSimulation: DemoStep[];
   resultPlaceholder: string;
   statusNote: string;
+  repoUrl?: string;
+  repoName?: string;
 }
 
 export interface ProcessStage {
@@ -225,6 +227,8 @@ export const siteContent = {
       resultPlaceholder:
         "Verified end-to-end across 2 test kits (16/16 test scenarios passed): clean bills, exact file-hash copies, business duplicates, wrong-total bills, blurry images, and 2-page PDFs — with zero double-writes to Ledger. [PLACEHOLDER: Add client production metrics once deployed for a client.]",
       statusNote: "Built & verified live with Google Drive + Google Sheets · 16/16 test-kit scenarios passed.",
+      repoUrl: "https://github.com/asifreduan69-tech/drive-invoice-worker",
+      repoName: "asifreduan69-tech/drive-invoice-worker",
     },
     {
       id: "website-to-pitch-agent",

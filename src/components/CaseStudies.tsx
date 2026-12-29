@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import {
   ArrowRight,
+  ArrowUpRight,
   ChevronLeft,
   ChevronRight,
   Layers,
@@ -200,11 +201,22 @@ export function CaseStudies() {
                     </span>
                   ))}
                 </div>
-                <div className="mt-4 flex items-center justify-between border-t border-[#7DB2FF]/15 pt-3.5 text-xs text-[#8DA5D1]">
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-[#7DB2FF]/15 pt-3.5 text-xs text-[#8DA5D1]">
                   <span className="inline-flex items-center gap-1.5">
-                    <Layers className="h-3.5 w-3.5 text-[#7DB2FF]" aria-hidden="true" />
+                    <Layers className="h-3.5 w-3.5 shrink-0 text-[#7DB2FF]" aria-hidden="true" />
                     {study.statusNote}
                   </span>
+                  {study.repoUrl && (
+                    <a
+                      href={study.repoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex shrink-0 items-center gap-1 rounded-full border border-[#7DB2FF]/30 bg-[#0A1C4E]/80 px-3 py-1 font-mono-tech text-[11px] font-semibold text-[#C5D8FA] transition-colors hover:border-[#7DB2FF]/70 hover:text-white"
+                    >
+                      GitHub: {study.repoName || "View repo"}
+                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </a>
+                  )}
                 </div>
               </div>
             </article>
