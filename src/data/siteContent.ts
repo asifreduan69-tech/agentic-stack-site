@@ -327,10 +327,10 @@ export const siteContent = {
       statusNote: "Blueprint ready · Replace result & demo link with your verified metrics.",
     },
     {
-      id: "change-guard-qa-agent",
+      id: "pr-regression-agent",
       number: "04",
       category: "Support & QA",
-      title: "Automated PR Regression & Fix Agent",
+      title: "pr-regression-agent — Automated PR Regression & Fix Agent",
       tagline: "PR preview tests (signup, login, checkout) → 5-way failure classifier → guarded fix PR.",
       stack: ["TypeScript", "Playwright", "Next.js", "GitHub Actions", "Gemini API"],
       problem:
