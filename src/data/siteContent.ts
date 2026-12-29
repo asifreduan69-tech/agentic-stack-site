@@ -326,9 +326,7 @@ export const siteContent = {
       ],
       resultPlaceholder:
         "[PLACEHOLDER: Add your verified outcome — e.g., response speed or qualified bookings measured after launch.]",
-      statusNote: "Built & pushed to GitHub · Replace result & demo link with your live deployment metrics.",
-      repoUrl: "https://github.com/asifreduan69-tech/real-estate-seo-support-agents",
-      repoName: "asifreduan69-tech/real-estate-seo-support-agents",
+      statusNote: "Blueprint ready · Replace result & demo link with your verified metrics.",
     },
     {
       id: "pr-regression-agent",
